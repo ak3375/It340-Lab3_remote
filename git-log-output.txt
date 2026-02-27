@@ -1,0 +1,25 @@
+commit a789dd4dd2167017a5b51f3ac7081853774bffbe
+Author: ak3375 <ak3375@njit.edu>
+Date:   Fri Feb 27 17:43:47 2026 +0000
+
+    Revert "added a new file to git"
+    
+    This reverts commit 45111cc95dbcf1149607e60b9690ec8fb9a5972f.
+
+commit 45111cc95dbcf1149607e60b9690ec8fb9a5972f
+Author: ak3375 <ak3375@njit.edu>
+Date:   Fri Feb 27 17:37:13 2026 +0000
+
+    added a new file to git
+
+commit db99fd15071f1a8a96fdb98d421ef1c2cdf06888
+Author: ak3375 <ak3375@njit.edu>
+Date:   Thu Feb 26 17:43:41 2026 +0000
+
+    changed os-release
+
+commit 0882471da11bba43a15c0f96176c8466208adf9a
+Author: ak3375 <ak3375@njit.edu>
+Date:   Thu Feb 26 17:24:35 2026 +0000
+
+    Initial commit
